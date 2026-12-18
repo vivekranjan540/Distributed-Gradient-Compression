@@ -1,0 +1,33 @@
+Epoch 1/25, Loss: 2.2872
+Epoch 2/25, Loss: 2.1951
+Epoch 3/25, Loss: 1.3921
+Epoch 4/25, Loss: 0.5535
+Epoch 5/25, Loss: 0.4005
+Epoch 6/25, Loss: 0.3398
+Epoch 7/25, Loss: 0.3041
+Epoch 8/25, Loss: 0.2758
+Epoch 9/25, Loss: 0.2536
+Epoch 10/25, Loss: 0.2329
+Epoch 11/25, Loss: 0.2167
+Epoch 12/25, Loss: 0.2004
+Epoch 13/25, Loss: 0.1868
+Epoch 14/25, Loss: 0.1734
+Epoch 15/25, Loss: 0.1635
+Epoch 16/25, Loss: 0.1552
+Epoch 17/25, Loss: 0.1436
+Epoch 18/25, Loss: 0.1361
+Epoch 19/25, Loss: 0.1322
+Epoch 20/25, Loss: 0.1246
+Epoch 21/25, Loss: 0.1192
+Epoch 22/25, Loss: 0.1149
+Epoch 23/25, Loss: 0.1121
+Epoch 24/25, Loss: 0.1067
+Epoch 25/25, Loss: 0.1035
+
+The Distributed Experiment Results are:
+Workers: 5
+Local batch size: 64
+Global batch size: 320
+Optimizer updates per worker: 4700
+Training time: 337.37 seconds
+Test accuracy: 96.94%

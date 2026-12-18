@@ -1,0 +1,20 @@
+Starting single-node training...
+Epoch 1/5, Loss: 1.3946
+Epoch 2/5, Loss: 0.3108
+Epoch 3/5, Loss: 0.2067
+Epoch 4/5, Loss: 0.1534
+Epoch 5/5, Loss: 0.1233
+
+========================================
+Single-Node Experiment Results
+========================================
+Nodes: 1
+Epochs: 5
+Learning rate: 0.01
+Local batch size: 64
+Global batch size: 64
+Optimizer updates: 4690
+Training time: 152.07 seconds
+Test accuracy: 96.77%
+Communication volume: 0.00 MB
+========================================

@@ -1,0 +1,18 @@
+Epoch 1/10, Loss: 2.1630
+Epoch 2/10, Loss: 0.7836
+Epoch 3/10, Loss: 0.3515
+Epoch 4/10, Loss: 0.2605
+Epoch 5/10, Loss: 0.2048
+Epoch 6/10, Loss: 0.1660
+Epoch 7/10, Loss: 0.1446
+Epoch 8/10, Loss: 0.1274
+Epoch 9/10, Loss: 0.1145
+Epoch 10/10, Loss: 0.1042
+
+The Distributed Experiment Results are:
+Workers: 10
+Local batch size: 64
+Global batch size: 640
+Optimizer updates per worker: 940
+Training time: 64.08 seconds
+Test accuracy: 96.62%

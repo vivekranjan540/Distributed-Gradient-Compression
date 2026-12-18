@@ -1,0 +1,23 @@
+Epoch 1/15, Loss: 2.2968
+Epoch 2/15, Loss: 2.2778
+Epoch 3/15, Loss: 2.2417
+Epoch 4/15, Loss: 2.1466
+Epoch 5/15, Loss: 1.7862
+Epoch 6/15, Loss: 1.0000
+Epoch 7/15, Loss: 0.6150
+Epoch 8/15, Loss: 0.4823
+Epoch 9/15, Loss: 0.4131
+Epoch 10/15, Loss: 0.3705
+Epoch 11/15, Loss: 0.3378
+Epoch 12/15, Loss: 0.3152
+Epoch 13/15, Loss: 0.2970
+Epoch 14/15, Loss: 0.2819
+Epoch 15/15, Loss: 0.2713
+
+The Distributed Experiment Results are:
+Workers: 10
+Local batch size: 64
+Global batch size: 640
+Optimizer updates per worker: 1410
+Training time: 99.26 seconds
+Test accuracy: 91.87%

@@ -1,0 +1,16 @@
+Epoch 1/5, Loss: 2.1630
+Epoch 2/5, Loss: 0.7836
+Epoch 3/5, Loss: 0.3515
+Epoch 4/5, Loss: 0.2605
+Epoch 5/5, Loss: 0.2048
+Distributed Experiment Results are :
+Workers: 10
+Epochs: 5
+Learning rate: 0.05
+Local batch size: 64
+Global batch size: 640
+Optimizer updates per worker: 470
+Training time: 27.18 seconds
+Test accuracy: 94.33%
+Gradient communication volume per worker: 194.74 MB
+Aggregate gradient communication volume: 1947.42 MB

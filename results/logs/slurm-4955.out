@@ -1,0 +1,31 @@
+Epoch 1/20, Loss: 1.6164
+Epoch 2/20, Loss: 0.3464
+Epoch 3/20, Loss: 0.1860
+Epoch 4/20, Loss: 0.1428
+Epoch 5/20, Loss: 0.1308
+Epoch 6/20, Loss: 0.0983
+Epoch 7/20, Loss: 0.0869
+Epoch 8/20, Loss: 0.0794
+Epoch 9/20, Loss: 0.0726
+Epoch 10/20, Loss: 0.0651
+Epoch 11/20, Loss: 0.0589
+Epoch 12/20, Loss: 0.0561
+Epoch 13/20, Loss: 0.0516
+Epoch 14/20, Loss: 0.0506
+Epoch 15/20, Loss: 0.0476
+Epoch 16/20, Loss: 0.0457
+Epoch 17/20, Loss: 0.0402
+Epoch 18/20, Loss: 0.0393
+Epoch 19/20, Loss: 0.0433
+Epoch 20/20, Loss: 0.0372
+Distributed Experiment Results are :
+Workers: 10
+Epochs: 20
+Learning rate: 0.1
+Local batch size: 64
+Global batch size: 640
+Optimizer updates per worker: 1880
+Training time: 122.15 seconds
+Test accuracy: 98.29%
+Gradient communication volume per worker: 778.97 MB
+Aggregate gradient communication volume: 7789.68 MB
